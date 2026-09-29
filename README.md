@@ -24,9 +24,7 @@
 ## 👩‍💻 Sobre mim
 # Olá! Eu sou a Cos 👋
 
-**Engenheira de Software e especialista em Inteligência Artificial**, 
-
-Atuo principalmente com **Engenharia de Software, Inteligência Artificial e desenvolvimento de sistemas**, buscando construir soluções eficientes, escaláveis e capazes de transformar dados em resultados relevantes.
+**Engenheira de Software e especialista em Inteligência Artificial**
 
 ### Sobre mim
 
