@@ -32,7 +32,6 @@
 * 🧠 **Especialista em Inteligência Artificial** — UFPR
 * 🎓 **Aluna especial de Pós-graduação em Computação** — UFSC e UTFPR
 * 🔬 Pesquisa em **IA para predição de risco em hemodiálise** — Mestrado Tecnologia em Saúde UFSC
-* 🌱 Interesses: **Inteligência Artificial, Engenharia de Software, sistemas escaláveis e tecnologia aplicada a problemas reais**
 
 > *“Transforming complex data into technology that actually helps people.”*
 
