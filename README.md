@@ -19,6 +19,12 @@
   <a href="mailto:pinassef22@gmail.com"><img src="./assets/contact/gmail.svg" alt="Contato por e-mail"></a>
 </p>
 
+## Para explorar meu trabalho
+
+- **Arquitetura de IA** · Veja como organizei a interface, a API e a busca por similaridade no meu TCC. [Arquitetura do FindThem](https://github.com/Costanza22/Find-Them/blob/main/ARCHITECTURE.md)
+- **Regras de negócio** · Veja como os requisitos de um cliente viraram cinco modalidades de crédito, um cronograma de parcelas e cenários compartilháveis. [Documentação do simulador](https://github.com/Costanza22/simulador-capital-de-giro#readme)
+- **Entrega para cliente** · Explore o site responsivo que desenvolvi como freelancer e compare a experiência publicada com a organização do código. [Site do AgroTerry](https://agro-terry.vercel.app/) · [Código-fonte](https://github.com/Costanza22/Agro-Terry)
+
 ## Minha stack
 
 **Linguagens**
@@ -90,6 +96,12 @@
     </td>
   </tr>
 </table>
+
+## Artigos e pesquisa
+
+- [Joi Patrio · Quando preservar patrimônio vira um problema de engenharia](https://medium.com/%40costanza22/preservar-mem%C3%B3ria-tamb%C3%A9m-%C3%A9-um-problema-de-engenharia-patrim%C3%B4nio-hist%C3%B3rico-sob-o-olhar-de-uma-026a08d4d122) · O contexto por trás do mapa de casarões de Joinville.
+- [FindThem · IA na busca por pessoas desaparecidas](https://medium.com/%40costanza22/como-a-intelig%C3%AAncia-artificial-est%C3%A1-ajudando-a-encontrar-pessoas-desaparecidas-9e5a7870e41f) · A motivação do projeto e os cuidados com o uso de dados.
+- [DialySmart · Pesquisa em saúde na UFSC](https://github.com/Costanza22/dialysmart-ufsc) · Protótipo de pesquisa sobre predição de instabilidade em hemodiálise, com [dicionário de dados preliminar](https://github.com/Costanza22/dialysmart-ufsc/blob/main/docs/dicionario-dados.md).
 
 ## Minha atividade no GitHub em 2026
 
