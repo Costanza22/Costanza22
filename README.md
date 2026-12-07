@@ -1,136 +1,96 @@
 <p align="center">
-  <img width="1536" height="1024" alt="bojack e diane" src="https://github.com/user-attachments/assets/abb7c092-288a-4ffc-9898-0d570fa09aa5" />
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:18152E,55:5B21B6,100:DB2777&amp;height=145&amp;section=header" alt="">
 </p>
 
-<div align="center">
-
-<a href="mailto:pinassef22@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-0f0c29?style=for-the-badge&logo=gmail&logoColor=a78bfa"/>
-</a>
-<a href="https://br.linkedin.com/in/costanzaassef">
-  <img src="https://img.shields.io/badge/-LinkedIn-0f0c29?style=for-the-badge&logo=linkedin&logoColor=a78bfa"/>
-</a>
-<a href="https://medium.com/@costanza22">
-  <img src="https://img.shields.io/badge/-Medium-0f0c29?style=for-the-badge&logo=medium&logoColor=a78bfa"/>
-</a>
-
-</div>
-
-<br/>
-
----
-
-## 👩‍💻 Sobre mim
-# Olá! Eu sou a Cos 👋
-
-**Engenheira de Software e especialista em Inteligência Artificial**
-
-### Sobre mim
-
-* 💻 **Engenheira de Software** — Centro de Tecnologia de Santa Catarina (CTSC)
-* 🧠 **Especialista em Inteligência Artificial** — UFPR
-* 🎓 **Aluna especial de Pós-graduação em Computação** — UFSC e UTFPR
-* 🔬 Pesquisa em **IA para predição de risco em hemodiálise** — Mestrado Tecnologia em Saúde UFSC
-
-> *“Transforming complex data into technology that actually helps people.”*
-
-
-## 🛠️ Tecnologias
+<h1 align="center">Costanza Pasquotto Assef</h1>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,react,nextjs,typescript,postgresql,mysql,docker,linux,git&theme=dark"/>
+  <strong>Engenheira de Software Full Stack · Especialista em Inteligência Artificial pela UFPR</strong>
 </p>
 
-<details>
-<summary>🔍 Ver detalhes da stack</summary>
+<p align="center">
+  Desenvolvo aplicações web. Meus projetos vão de uma API de busca por similaridade<br>
+  a um simulador de crédito que calcula cada parcela no navegador.
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://br.linkedin.com/in/costanzaassef"><img src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://medium.com/@costanza22"><img src="https://img.shields.io/badge/Artigos-27264A?style=for-the-badge&amp;logo=medium&amp;logoColor=white" alt="Artigos no Medium"></a>
+  <a href="mailto:pinassef22@gmail.com"><img src="https://img.shields.io/badge/Contato-6D28D9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contato por e-mail"></a>
+</p>
 
-| Camada | Tecnologias |
-|--------|-------------|
-| **Backend** | Node.js · REST APIs · Microsserviços · HL7 FHIR |
-| **Frontend** | React · Next.js · TypeScript · Tailwind CSS · Dashboards clínicos |
-| **Data & AI** | PostgreSQL · MySQL · SQLite · Pipelines ETL · Random Forest · SVM · LSTM |
-| **Infra** | Docker · Linux · Git · HTTPS/SSL · LGPD |
+## Minha stack
 
-</details>
+**Linguagens**
 
----
+<p>
+  <img src="./assets/stack/javascript.svg" alt="JavaScript" height="34">
+  <img src="./assets/stack/typescript.svg" alt="TypeScript" height="34">
+  <img src="./assets/stack/python.svg" alt="Python" height="34">
+</p>
 
-## 🔬 Projetos em Destaque
+**Interfaces**
+
+<p>
+  <img src="./assets/stack/react.svg" alt="React" height="34">
+  <img src="./assets/stack/nextdotjs.svg" alt="Next.js" height="34">
+  <img src="./assets/stack/tailwindcss.svg" alt="Tailwind CSS" height="34">
+</p>
+
+**APIs e dados**
+
+<p>
+  <img src="./assets/stack/nodedotjs.svg" alt="Node.js" height="34">
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI" height="34">
+  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" height="34">
+  <img src="./assets/stack/sqlite.svg" alt="SQLite" height="34">
+</p>
+
+**Ambiente**
+
+<p>
+  <img src="./assets/stack/docker.svg" alt="Docker" height="34">
+  <img src="./assets/stack/linux.svg" alt="Linux" height="34">
+  <img src="./assets/stack/git.svg" alt="Git" height="34">
+</p>
+
+## Projetos em destaque
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">🫀 DialySmart</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js-0f0c29?style=flat&logo=nextdotjs&logoColor=a78bfa"/>
-        <img src="https://img.shields.io/badge/TypeScript-0f0c29?style=flat&logo=typescript&logoColor=a78bfa"/>
-        <img src="https://img.shields.io/badge/IA%20Clínica-0f0c29?style=flat&logo=openai&logoColor=a78bfa"/>
-        <img src="https://img.shields.io/badge/UFSC-0f0c29?style=flat&logoColor=a78bfa"/>
-      </p>
-      <p>
-        Protótipo de app móvel com IA para <strong>predição de instabilidade hemodinâmica</strong> em hemodiálise — projeto de mestrado em Informática em Saúde (UFSC).<br/><br/>
-        Alertas estratificados (preventivo e crítico), integração com prontuário Tasy via HL7 FHIR, arquitetura em microsserviços e conformidade com LGPD.<br/><br/>
-        Algoritmos candidatos: <strong>Random Forest · SVM · LSTM</strong><br/>
-        Métricas: acurácia, sensibilidade, especificidade, AUC-ROC.
-      </p>
-      <p align="center">
-        <a href="https://github.com/Costanza22/dialysmart-ufsc">
-          <img src="https://img.shields.io/badge/Ver%20Repositório-0f0c29?style=for-the-badge&logo=github&logoColor=a78bfa"/>
-        </a>
-      </p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Costanza22/Find-Them">FindThem</a></h3>
+      <p><strong>TCC na UFPR</strong> · React, Python e FastAPI</p>
+      <p>Como organizar avistamentos e investigar possíveis correspondências? Desenvolvi uma interface de registro de casos e uma API de busca por similaridade com embeddings faciais.</p>
+      <p><a href="https://find-them-swart.vercel.app/"><img width="420" src="./assets/projects/findthem.jpg" alt="Captura da página inicial do FindThem"></a></p>
+      <p><a href="https://find-them-swart.vercel.app/">Demonstração ↗</a> · <a href="https://github.com/Costanza22/Find-Them/blob/main/ARCHITECTURE.md">Arquitetura e privacidade ↗</a></p>
     </td>
-    <td width="50%">
-      <h3 align="center">💉 GlucoCare</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-0f0c29?style=flat&logo=react&logoColor=a78bfa"/>
-        <img src="https://img.shields.io/badge/Node.js-0f0c29?style=flat&logo=nodedotjs&logoColor=a78bfa"/>
-        <img src="https://img.shields.io/badge/SQLite-0f0c29?style=flat&logo=sqlite&logoColor=a78bfa"/>
-      </p>
-      <p>Aplicativo full-stack para monitoramento de diabetes. Dashboard com média 7 dias, gráficos de evolução, faixa alvo 70–140 mg/dL, exportação CSV/JSON e suporte offline.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Costanza22/simulador-capital-de-giro">Simulador de Capital de Giro</a></h3>
+      <p><strong>Projeto para cliente</strong> · TypeScript</p>
+      <p>Como comparar cinco modalidades de crédito nas mesmas condições? Implementei um simulador com amortização constante, juros por dias corridos e correção monetária. Os cenários podem ser compartilhados por link e as parcelas exportadas em CSV.</p>
+      <p><a href="https://github.com/Costanza22/simulador-capital-de-giro#readme"><img width="420" src="./assets/projects/capital-de-giro.jpg" alt="Captura do simulador com resumo e gráfico do saldo"></a></p>
+      <p><a href="https://github.com/Costanza22/simulador-capital-de-giro#readme">Explorar regras e cálculos ↗</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3 align="center">🌾 Gluten Aware</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PostgreSQL-0f0c29?style=flat&logo=postgresql&logoColor=a78bfa"/>
-        <img src="https://img.shields.io/badge/React-0f0c29?style=flat&logo=react&logoColor=a78bfa"/>
-        <img src="https://img.shields.io/badge/IA-0f0c29?style=flat&logo=openai&logoColor=a78bfa"/>
-      </p>
-      <p>Detector inteligente de produtos sem glúten para celíacos. Análise detalhada de rótulos com alertas de risco e IA para classificação de ingredientes.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Costanza22/Joi-Patrio-Novo">Joi Patrio</a></h3>
+      <p><strong>Patrimônio histórico</strong> · Mapa interativo</p>
+      <p>Como explorar os casarões históricos de Joinville? O mapa situa os imóveis na cidade, enquanto o catálogo reúne fotos, histórias e detalhes arquitetônicos.</p>
+            <p><a href="https://joi-patrio.vercel.app/"><img width="420" src="https://github.com/user-attachments/assets/0a999ef0-bee8-4daf-81a5-1aecd64cce30" alt="Registro visual do projeto Joi Patrio"></a></p>
+      <p><a href="https://joi-patrio.vercel.app/">Abrir o mapa ↗</a> · <a href="https://github.com/Costanza22/Joi-Patrio-Novo#readme">Documentação ↗</a></p>
     </td>
-    <td width="50%">
-      <h3 align="center">🧪 BHT Detector</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-0f0c29?style=flat&logo=python&logoColor=a78bfa"/>
-        <img src="https://img.shields.io/badge/Web%20Scraping-0f0c29?style=flat&logo=selenium&logoColor=a78bfa"/>
-      </p>
-      <p>Identificação de conservantes (BHT) em rótulos de alimentos via IA e busca por fórmula química. Voltado para pessoas com alergias a conservantes.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Costanza22/Agro-Terry">AgroTerry</a></h3>
+      <p><strong>Trabalho freelancer</strong> · Next.js e React</p>
+      <p>Como apresentar operações agrícolas e facilitar o contato comercial? Desenvolvi um site responsivo com páginas de áreas produtivas, detalhes da operação e formulário de contato.</p>
+      <p><a href="https://agro-terry.vercel.app/"><img width="420" src="./assets/projects/agroterry.jpg" alt="Captura da página inicial do AgroTerry"></a></p>
+      <p><a href="https://agro-terry.vercel.app/">Visitar o site ↗</a></p>
     </td>
   </tr>
 </table>
 
----
+## Minha atividade no GitHub em 2026
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Costanza22&theme=tokyonight&hide_border=true&background=0f0c29&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Costanza22&theme=tokyo-night&hide_border=true&bg_color=0f0c29&color=a78bfa&line=a78bfa&point=ffffff"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
-</p>
+[Ver calendário oficial de contribuições de 2026 ↗](https://github.com/Costanza22?tab=overview&from=2026-01-01&to=2026-12-07)
