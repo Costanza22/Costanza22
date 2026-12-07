@@ -1,8 +1,6 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:18152E,55:5B21B6,100:DB2777&amp;height=145&amp;section=header" alt="">
+  <img width="1000" src="./assets/profile-header.svg" alt="Costanza Pasquotto Assef · Engenharia de Software Full Stack e IA">
 </p>
-
-<h1 align="center">Costanza Pasquotto Assef</h1>
 
 <p align="center">
   <strong>Engenheira de Software Full Stack · Especialista em Inteligência Artificial pela UFPR</strong>
