@@ -15,8 +15,8 @@
 
 <p align="center">
   <a href="https://br.linkedin.com/in/costanzaassef"><img src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://medium.com/@costanza22"><img src="https://img.shields.io/badge/Artigos-27264A?style=for-the-badge&amp;logo=medium&amp;logoColor=white" alt="Artigos no Medium"></a>
-  <a href="mailto:pinassef22@gmail.com"><img src="https://img.shields.io/badge/Contato-6D28D9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contato por e-mail"></a>
+  <a href="https://medium.com/@costanza22"><img src="./assets/contact/medium.svg" alt="Artigos no Medium"></a>
+  <a href="mailto:pinassef22@gmail.com"><img src="./assets/contact/gmail.svg" alt="Contato por e-mail"></a>
 </p>
 
 ## Minha stack
