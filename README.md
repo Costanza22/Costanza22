@@ -105,10 +105,41 @@ Distribuição por linguagem principal em 74 repositórios públicos, sem forks.
   </tr>
 </table>
 
+## FindThem · Do avistamento à revisão
+
+```mermaid
+flowchart LR
+  A["React<br/>Envia foto do avistamento"] --> B["FastAPI<br/>Recebe o registro"]
+  B --> C["Visão computacional<br/>Extrai o embedding facial"]
+  C --> D["Busca vetorial<br/>Compara com os casos registrados"]
+  D --> E["React<br/>Exibe possíveis correspondências para revisão"]
+```
+
+[Ver a arquitetura e as considerações de privacidade](https://github.com/Costanza22/Find-Them/blob/main/ARCHITECTURE.md)
+
+## AgroTerry · Caso de projeto
+
+- **Pedido do cliente** · Apresentar as áreas produtivas e abrir um canal de contato para clientes e parceiros.
+- **Entrega** · Site responsivo com páginas de áreas produtivas, detalhes da operação e formulário de contato.
+- **Decisão técnica** · Organizei as rotas com o App Router do Next.js e reutilizei componentes de navegação e layout entre as páginas.
+
 ## Artigos e pesquisa
 
-- [Joi Patrio · Quando preservar patrimônio vira um problema de engenharia](https://medium.com/%40costanza22/preservar-mem%C3%B3ria-tamb%C3%A9m-%C3%A9-um-problema-de-engenharia-patrim%C3%B4nio-hist%C3%B3rico-sob-o-olhar-de-uma-026a08d4d122) · O contexto por trás do mapa de casarões de Joinville.
-- [FindThem · IA na busca por pessoas desaparecidas](https://medium.com/%40costanza22/como-a-intelig%C3%AAncia-artificial-est%C3%A1-ajudando-a-encontrar-pessoas-desaparecidas-9e5a7870e41f) · A motivação do projeto e os cuidados com o uso de dados.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://medium.com/%40costanza22/preservar-mem%C3%B3ria-tamb%C3%A9m-%C3%A9-um-problema-de-engenharia-patrim%C3%B4nio-hist%C3%B3rico-sob-o-olhar-de-uma-026a08d4d122"><img width="420" src="https://github.com/user-attachments/assets/0a999ef0-bee8-4daf-81a5-1aecd64cce30" alt="Imagem do projeto Joi Patrio"></a>
+      <h3><a href="https://medium.com/%40costanza22/preservar-mem%C3%B3ria-tamb%C3%A9m-%C3%A9-um-problema-de-engenharia-patrim%C3%B4nio-hist%C3%B3rico-sob-o-olhar-de-uma-026a08d4d122">Quando preservar patrimônio vira um problema de engenharia</a></h3>
+      <p>O contexto por trás do mapa de casarões de Joinville.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://medium.com/%40costanza22/como-a-intelig%C3%AAncia-artificial-est%C3%A1-ajudando-a-encontrar-pessoas-desaparecidas-9e5a7870e41f"><img width="420" src="./assets/projects/findthem.jpg" alt="Tela inicial do FindThem"></a>
+      <h3><a href="https://medium.com/%40costanza22/como-a-intelig%C3%AAncia-artificial-est%C3%A1-ajudando-a-encontrar-pessoas-desaparecidas-9e5a7870e41f">IA na busca por pessoas desaparecidas</a></h3>
+      <p>A motivação do FindThem e os cuidados com o uso de dados.</p>
+    </td>
+  </tr>
+</table>
+
 - [DialySmart · Pesquisa em saúde na UFSC](https://github.com/Costanza22/dialysmart-ufsc) · Protótipo de pesquisa sobre predição de instabilidade em hemodiálise, com [dicionário de dados preliminar](https://github.com/Costanza22/dialysmart-ufsc/blob/main/docs/dicionario-dados.md).
 
 ## Minha atividade no GitHub em 2026
