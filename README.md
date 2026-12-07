@@ -60,6 +60,14 @@
   <img src="./assets/stack/git.svg" alt="Git" height="34">
 </p>
 
+### Linguagens nos meus repositórios
+
+<p align="center">
+  <img width="565" src="./assets/languages.svg" alt="JavaScript: 20, HTML: 16, TypeScript: 10, Python: 10, Outros / sem classificação: 9, CSS: 6, Java: 3">
+</p>
+
+Distribuição por linguagem principal em 74 repositórios públicos, sem forks. Cada repositório conta uma vez. Dados de 7 de dezembro de 2026.
+
 ## Projetos em destaque
 
 <table>
