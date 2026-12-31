@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Engenheira de Software Full Stack · Especialista em Inteligência Artificial pela UFPR</strong>
+  <strong>Engenheira de Software Full Stack · Especialista em Inteligência Artificial Aplicada pela UFPR</strong>
 </p>
 
 <p align="center">
@@ -16,6 +16,12 @@
   <a href="https://medium.com/@costanza22"><img src="./assets/contact/medium.svg" alt="Artigos no Medium"></a>
   <a href="mailto:pinassef22@gmail.com"><img src="./assets/contact/gmail.svg" alt="Contato por e-mail"></a>
 </p>
+
+## Formação acadêmica e aprovações
+
+- **UFPR · Universidade Federal do Paraná** — Especialização concluída em Inteligência Artificial Aplicada.
+- **UTFPR · Universidade Tecnológica Federal do Paraná** — Aprovada em processo seletivo acadêmico.
+- **UFSC · Universidade Federal de Santa Catarina** — Aprovada em processo seletivo para estudos em Inteligência Artificial, incluindo avaliação em Visão Computacional.
 
 ## Para explorar meu trabalho
 
