@@ -17,6 +17,8 @@
 - **UFSC — Universidade Federal de Santa Catarina:** Ingresso após aprovação em processo seletivo.
 - **UTFPR — Universidade Tecnológica Federal do Paraná:** Aprovação em processo seletivo, sem ingresso.
 
+**Etapas dos processos seletivos:** análise do histórico escolar, avaliação do currículo profissional e da experiência, prova e entrevista.
+
 ## Sobre mim
 
 Desenvolvo **aplicações web de ponta a ponta**, integrando interfaces, APIs e regras de negócio. Minha formação em inteligência artificial complementa essa atuação com conhecimentos em visão computacional e busca por similaridade. Trabalho em projetos comerciais e acadêmicos, com atenção à arquitetura, à manutenção do código e à experiência do usuário.
