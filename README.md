@@ -11,6 +11,12 @@
   <a href="mailto:pinassef22@gmail.com">E-mail</a>
 </p>
 
+## Formação e aprovações
+
+- **UFPR — Universidade Federal do Paraná:** Especialização em Inteligência Artificial Aplicada, concluída.
+- **UFSC — Universidade Federal de Santa Catarina:** Ingresso após aprovação em processo seletivo.
+- **UTFPR — Universidade Tecnológica Federal do Paraná:** Aprovação em processo seletivo, sem ingresso.
+
 ## Sobre mim
 
 Desenvolvo **aplicações web de ponta a ponta**, integrando interfaces, APIs e regras de negócio. Minha formação em inteligência artificial complementa essa atuação com conhecimentos em visão computacional e busca por similaridade. Trabalho em projetos comerciais e acadêmicos, com atenção à arquitetura, à manutenção do código e à experiência do usuário.
@@ -69,12 +75,6 @@ Plataforma de catalogação dos casarões históricos de Joinville que reúne re
 - **Backend e dados:** Node.js · FastAPI · PostgreSQL · SQLite · MySQL
 - **Ferramentas:** Git · Docker · Linux
 - **IA aplicada:** Visão computacional · Embeddings faciais · Busca por similaridade
-
-## Formação e aprovações
-
-- **UFPR — Universidade Federal do Paraná:** Especialização em Inteligência Artificial Aplicada, concluída.
-- **UFSC — Universidade Federal de Santa Catarina:** Ingresso após aprovação em processo seletivo.
-- **UTFPR — Universidade Tecnológica Federal do Paraná:** Aprovação em processo seletivo, sem ingresso.
 
 ## Pesquisa e publicações
 
