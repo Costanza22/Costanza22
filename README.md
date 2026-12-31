@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="820" src="./assets/profile-header.svg" alt="Costanza Pasquotto Assef · Engenharia de Software Full Stack e IA">
+  <img width="820" src="./assets/profile-header.svg" alt="Costanza Pasquotto Assef — Engenharia de Software">
 </p>
 
 <h3 align="center">Engenheira de Software Full Stack · Especialista em Inteligência Artificial Aplicada pela UFPR</h3>
@@ -8,7 +8,8 @@
   <a href="https://costanza-assef-portfolio.vercel.app/">Portfólio</a> ·
   <a href="https://br.linkedin.com/in/costanzaassef">LinkedIn</a> ·
   <a href="https://medium.com/@costanza22">Medium</a> ·
-  <a href="mailto:pinassef22@gmail.com">E-mail</a>
+  <a href="mailto:pinassef22@gmail.com">E-mail</a> ·
+  <a href="./README.en.md">English version</a>
 </p>
 
 ## Formação e aprovações
@@ -16,12 +17,20 @@
 - **UFPR — Universidade Federal do Paraná:** Especialização em Inteligência Artificial Aplicada, concluída.
 - **UFSC — Universidade Federal de Santa Catarina:** Ingresso após aprovação em processo seletivo.
 - **UTFPR — Universidade Tecnológica Federal do Paraná:** Aprovação em processo seletivo acadêmico.
+- **Católica de Santa Catarina:** Bacharelado em Engenharia de Software, concluído em 2024.
 
 **Etapas dos processos seletivos:** análise do histórico escolar, avaliação do currículo profissional e da experiência, prova de raciocínio lógico e matemática, e entrevista.
 
 ## Sobre mim
 
-Desenvolvo **aplicações web de ponta a ponta**, integrando interfaces, APIs e regras de negócio. Minha formação em inteligência artificial complementa essa atuação com conhecimentos em visão computacional e busca por similaridade. Trabalho em projetos comerciais e acadêmicos, com atenção à arquitetura, à manutenção do código e à experiência do usuário.
+Desenvolvo **aplicações web de ponta a ponta**, integrando interfaces, APIs e regras de negócio. Minha formação em inteligência artificial complementa essa atuação com conhecimentos em visão computacional e busca por similaridade. Também tenho experiência em sustentação de sistemas, suporte técnico e análise de dados, com atenção à manutenção do código, à resolução de incidentes e à experiência do usuário.
+
+## Experiência profissional
+
+- **Instituto ALUME · Desenvolvimento e sustentação web** — Desenvolvimento e manutenção de aplicações web, investigação de problemas e evolução de soluções digitais.
+- **Projetos freelancer · Desenvolvimento Full Stack** — Levantamento de requisitos, implementação de interfaces e APIs, entrega e suporte pós-implantação para clientes.
+- **Schulze Advogados · Suporte de TI** — Atendimento técnico remoto e presencial, gestão de chamados, diagnóstico de incidentes e monitoramento de infraestrutura com Zabbix.
+- **WEG · Inteligência de Mercado** — Análise de dados, automação de processos com Python e Airflow e elaboração de relatórios e dashboards.
 
 ## Projetos selecionados
 
@@ -70,13 +79,20 @@ Plataforma de catalogação dos casarões históricos de Joinville que reúne re
   <p><a href="https://joi-patrio.vercel.app/"><img width="640" src="https://github.com/user-attachments/assets/0a999ef0-bee8-4daf-81a5-1aecd64cce30" alt="Registro visual do Joi Patrio"></a></p>
 </details>
 
-## Tecnologias
+## Competências técnicas
 
 - **Linguagens:** JavaScript · TypeScript · Python
 - **Frontend:** React · Next.js · Tailwind CSS
 - **Backend e dados:** Node.js · FastAPI · PostgreSQL · SQLite · MySQL
 - **Ferramentas:** Git · Docker · Linux
 - **IA aplicada:** Visão computacional · Embeddings faciais · Busca por similaridade
+- **Suporte e infraestrutura:** Windows · Linux · Service Desk · Active Directory · Microsoft 365 · TCP/IP, DNS e DHCP · Zabbix
+
+## Certificações e idiomas
+
+- **Certificação:** Certificado Profissional de Suporte de TI do Google.
+- **Capacitação:** Curso de Extensão em Redes de Computadores.
+- **Idiomas:** Inglês avançado · Alemão avançado.
 
 ## Pesquisa e publicações
 
