@@ -89,12 +89,10 @@ Protótipo de pesquisa que propõe o uso de inteligência artificial para apoiar
 - [IA na busca por pessoas desaparecidas](https://medium.com/%40costanza22/como-a-intelig%C3%AAncia-artificial-est%C3%A1-ajudando-a-encontrar-pessoas-desaparecidas-9e5a7870e41f) — motivação do FindThem, aplicações de visão computacional e responsabilidade no tratamento de dados.
 - [Preservar memória também é um problema de engenharia](https://medium.com/%40costanza22/preservar-mem%C3%B3ria-tamb%C3%A9m-%C3%A9-um-problema-de-engenharia-patrim%C3%B4nio-hist%C3%B3rico-sob-o-olhar-de-uma-026a08d4d122) — como a tecnologia pode contribuir para a documentação e valorização do patrimônio histórico.
 
-<details>
-  <summary><strong>Estatísticas do GitHub</strong></summary>
+## Estatísticas do GitHub
 
-  <p align="center"><img width="565" src="./assets/languages.svg" alt="JavaScript: 20, HTML: 16, TypeScript: 10, Python: 10, Outros ou sem classificação: 9, CSS: 6, Java: 3"></p>
+<p align="center"><img width="565" src="./assets/languages.svg" alt="JavaScript: 20, HTML: 16, TypeScript: 10, Python: 10, Outros ou sem classificação: 9, CSS: 6, Java: 3"></p>
 
-  Distribuição por linguagem principal em 74 repositórios públicos, sem forks. Cada repositório conta uma vez. Dados de 7 de dezembro de 2026.
+Distribuição por linguagem principal em 74 repositórios públicos, sem forks. Cada repositório conta uma vez. Dados de 7 de dezembro de 2026.
 
-  [Ver contribuições no GitHub em 2026](https://github.com/Costanza22?tab=overview&from=2026-01-01&to=2026-12-31)
-</details>
+[Ver contribuições no GitHub em 2026](https://github.com/Costanza22?tab=overview&from=2026-01-01&to=2026-12-31)
