@@ -1,151 +1,100 @@
 <p align="center">
-  <img width="1000" src="./assets/profile-header.svg" alt="Costanza Pasquotto Assef · Engenharia de Software Full Stack e IA">
+  <img width="820" src="./assets/profile-header.svg" alt="Costanza Pasquotto Assef · Engenharia de Software Full Stack e IA">
 </p>
+
+<h3 align="center">Engenheira de Software Full Stack · Especialista em Inteligência Artificial Aplicada pela UFPR</h3>
 
 <p align="center">
-  <strong>Engenheira de Software Full Stack · Especialista em Inteligência Artificial Aplicada pela UFPR</strong>
+  <a href="https://costanza-assef-portfolio.vercel.app/">Portfólio</a> ·
+  <a href="https://br.linkedin.com/in/costanzaassef">LinkedIn</a> ·
+  <a href="https://medium.com/@costanza22">Medium</a> ·
+  <a href="mailto:pinassef22@gmail.com">E-mail</a>
 </p>
 
-<p align="center">
-  Desenvolvo aplicações web. Meus projetos vão de uma API de busca por similaridade<br>
-  a um simulador de crédito que calcula cada parcela no navegador.
-</p>
+## Sobre mim
 
-<p align="center">
-  <a href="https://br.linkedin.com/in/costanzaassef"><img src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://medium.com/@costanza22"><img src="./assets/contact/medium.svg" alt="Artigos no Medium"></a>
-  <a href="mailto:pinassef22@gmail.com"><img src="./assets/contact/gmail.svg" alt="Contato por e-mail"></a>
-</p>
+Desenvolvo **aplicações web de ponta a ponta**, integrando interfaces, APIs e regras de negócio. Minha formação em inteligência artificial complementa essa atuação com conhecimentos em visão computacional e busca por similaridade. Trabalho em projetos comerciais e acadêmicos, com atenção à arquitetura, à manutenção do código e à experiência do usuário.
 
-## Formação acadêmica e aprovações
+## Projetos selecionados
 
-- **UFPR · Universidade Federal do Paraná** — Especialização concluída em Inteligência Artificial Aplicada.
-- **UTFPR · Universidade Tecnológica Federal do Paraná** — Aprovada em processo seletivo acadêmico.
-- **UFSC · Universidade Federal de Santa Catarina** — Aprovada em processo seletivo para estudos em Inteligência Artificial, incluindo avaliação em Visão Computacional.
+### [FindThem](https://github.com/Costanza22/Find-Them) — Inteligência artificial e visão computacional
 
-## Para explorar meu trabalho
+*TCC de especialização na UFPR · React, Python e FastAPI*
 
-- **Arquitetura de IA** · Veja como organizei a interface, a API e a busca por similaridade no meu TCC. [Arquitetura do FindThem](https://github.com/Costanza22/Find-Them/blob/main/ARCHITECTURE.md)
-- **Regras de negócio** · Veja como os requisitos de um cliente viraram cinco modalidades de crédito, um cronograma de parcelas e cenários compartilháveis. [Documentação do simulador](https://github.com/Costanza22/simulador-capital-de-giro#readme)
-- **Entrega para cliente** · Explore o site responsivo que desenvolvi como freelancer e compare a experiência publicada com a organização do código. [Site do AgroTerry](https://agro-terry.vercel.app/) · [Código-fonte](https://github.com/Costanza22/Agro-Terry)
+Sistema de apoio à busca por pessoas desaparecidas. Integrei o registro de casos e avistamentos a uma API que extrai embeddings faciais e realiza buscas por similaridade em uma base vetorial. As possíveis correspondências são encaminhadas para revisão humana, com atenção à privacidade dos dados.
 
-## Minha stack
+<a href="https://find-them-swart.vercel.app/"><img width="640" src="./assets/projects/findthem.jpg" alt="Tela inicial do FindThem"></a>
 
-**Linguagens**
+[Ver demonstração](https://find-them-swart.vercel.app/) · [Arquitetura, modelos e privacidade](https://github.com/Costanza22/Find-Them/blob/main/ARCHITECTURE.md)
 
-<p>
-  <img src="./assets/stack/javascript.svg" alt="JavaScript" height="34">
-  <img src="./assets/stack/typescript.svg" alt="TypeScript" height="34">
-  <img src="./assets/stack/python.svg" alt="Python" height="34">
-</p>
+### [Simulador de Capital de Giro](https://github.com/Costanza22/simulador-capital-de-giro) — Engenharia de regras de negócio
 
-**Interfaces**
+*Projeto para cliente · TypeScript*
 
-<p>
-  <img src="./assets/stack/react.svg" alt="React" height="34">
-  <img src="./assets/stack/nextdotjs.svg" alt="Next.js" height="34">
-  <img src="./assets/stack/tailwindcss.svg" alt="Tailwind CSS" height="34">
-</p>
+Transformei regras financeiras em uma aplicação que compara cinco modalidades de crédito, calcula amortização, juros e correção monetária e apresenta a evolução do saldo devedor. As simulações são executadas no navegador, com exportação de parcelas em CSV, cenários compartilháveis por link e estudos de reestruturação de dívidas.
 
-**APIs e dados**
+[Explorar cálculos e documentação](https://github.com/Costanza22/simulador-capital-de-giro#readme)
 
-<p>
-  <img src="./assets/stack/nodedotjs.svg" alt="Node.js" height="34">
-  <img src="./assets/stack/fastapi.svg" alt="FastAPI" height="34">
-  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" height="34">
-  <img src="./assets/stack/sqlite.svg" alt="SQLite" height="34">
-</p>
+### [AgroTerry](https://github.com/Costanza22/Agro-Terry) — Desenvolvimento web para o agronegócio
 
-**Ambiente**
+*Trabalho freelancer · Next.js, React e JavaScript*
 
-<p>
-  <img src="./assets/stack/docker.svg" alt="Docker" height="34">
-  <img src="./assets/stack/linux.svg" alt="Linux" height="34">
-  <img src="./assets/stack/git.svg" alt="Git" height="34">
-</p>
+Desenvolvi uma plataforma institucional responsiva para uma iniciativa agrotech, convertendo requisitos do cliente em páginas de áreas produtivas, detalhes operacionais e canais de contato comercial. A estrutura utiliza o App Router e componentes reutilizáveis para facilitar futuras evoluções.
 
-### Linguagens nos meus repositórios
+[Visitar o site](https://agro-terry.vercel.app/) · [Código e documentação](https://github.com/Costanza22/Agro-Terry#readme)
 
-<p align="center">
-  <img width="565" src="./assets/languages.svg" alt="JavaScript: 20, HTML: 16, TypeScript: 10, Python: 10, Outros / sem classificação: 9, CSS: 6, Java: 3">
-</p>
+### [Joi Patrio](https://github.com/Costanza22/Joi-Patrio-Novo) — Patrimônio histórico digital
 
-Distribuição por linguagem principal em 74 repositórios públicos, sem forks. Cada repositório conta uma vez. Dados de 7 de dezembro de 2026.
+*React, Node.js, MySQL e Docker*
 
-## Projetos em destaque
+Plataforma de catalogação dos casarões históricos de Joinville que reúne registros fotográficos, informações arquitetônicas e um mapa interativo. O projeto aproxima a preservação cultural da engenharia de software e inclui documentação de arquitetura, casos de uso e monitoramento.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Costanza22/Find-Them">FindThem</a></h3>
-      <p><strong>TCC na UFPR</strong> · React, Python e FastAPI</p>
-      <p>Como organizar avistamentos e investigar possíveis correspondências? Desenvolvi uma interface de registro de casos e uma API de busca por similaridade com embeddings faciais.</p>
-      <p><a href="https://find-them-swart.vercel.app/"><img width="420" src="./assets/projects/findthem.jpg" alt="Captura da página inicial do FindThem"></a></p>
-      <p><a href="https://find-them-swart.vercel.app/">Demonstração ↗</a> · <a href="https://github.com/Costanza22/Find-Them/blob/main/ARCHITECTURE.md">Arquitetura e privacidade ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Costanza22/simulador-capital-de-giro">Simulador de Capital de Giro</a></h3>
-      <p><strong>Projeto para cliente</strong> · TypeScript</p>
-      <p>Como comparar cinco modalidades de crédito nas mesmas condições? Implementei um simulador com amortização constante, juros por dias corridos e correção monetária. Os cenários podem ser compartilhados por link e as parcelas exportadas em CSV.</p>
-      <p><a href="https://github.com/Costanza22/simulador-capital-de-giro#readme"><img width="420" src="./assets/projects/capital-de-giro.jpg" alt="Captura do simulador com resumo e gráfico do saldo"></a></p>
-      <p><a href="https://github.com/Costanza22/simulador-capital-de-giro#readme">Explorar regras e cálculos ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Costanza22/Joi-Patrio-Novo">Joi Patrio</a></h3>
-      <p><strong>Patrimônio histórico</strong> · Mapa interativo</p>
-      <p>Como explorar os casarões históricos de Joinville? O mapa situa os imóveis na cidade, enquanto o catálogo reúne fotos, histórias e detalhes arquitetônicos.</p>
-            <p><a href="https://joi-patrio.vercel.app/"><img width="420" src="https://github.com/user-attachments/assets/0a999ef0-bee8-4daf-81a5-1aecd64cce30" alt="Registro visual do projeto Joi Patrio"></a></p>
-      <p><a href="https://joi-patrio.vercel.app/">Abrir o mapa ↗</a> · <a href="https://github.com/Costanza22/Joi-Patrio-Novo#readme">Documentação ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Costanza22/Agro-Terry">AgroTerry</a></h3>
-      <p><strong>Trabalho freelancer</strong> · Next.js e React</p>
-      <p>Como apresentar operações agrícolas e facilitar o contato comercial? Desenvolvi um site responsivo com páginas de áreas produtivas, detalhes da operação e formulário de contato.</p>
-      <p><a href="https://agro-terry.vercel.app/"><img width="420" src="./assets/projects/agroterry.jpg" alt="Captura da página inicial do AgroTerry"></a></p>
-      <p><a href="https://agro-terry.vercel.app/">Visitar o site ↗</a></p>
-    </td>
-  </tr>
-</table>
+[Abrir o mapa](https://joi-patrio.vercel.app/) · [Documentação](https://github.com/Costanza22/Joi-Patrio-Novo#readme)
 
-## FindThem · Do avistamento à revisão
+<details>
+  <summary><strong>Galeria de projetos</strong></summary>
 
-```mermaid
-flowchart LR
-  A["React<br/>Envia foto do avistamento"] --> B["FastAPI<br/>Recebe o registro"]
-  B --> C["Visão computacional<br/>Extrai o embedding facial"]
-  C --> D["Busca vetorial<br/>Compara com os casos registrados"]
-  D --> E["React<br/>Exibe possíveis correspondências para revisão"]
-```
+  <p><strong>Simulador de Capital de Giro</strong></p>
+  <p><a href="https://github.com/Costanza22/simulador-capital-de-giro#readme"><img width="640" src="./assets/projects/capital-de-giro.jpg" alt="Painel de simulação e evolução do saldo devedor"></a></p>
+  <p><strong>AgroTerry</strong></p>
+  <p><a href="https://agro-terry.vercel.app/"><img width="640" src="./assets/projects/agroterry.jpg" alt="Página inicial do AgroTerry"></a></p>
+  <p><strong>Joi Patrio</strong></p>
+  <p><a href="https://joi-patrio.vercel.app/"><img width="640" src="https://github.com/user-attachments/assets/0a999ef0-bee8-4daf-81a5-1aecd64cce30" alt="Registro visual do Joi Patrio"></a></p>
+</details>
 
-[Ver a arquitetura e as considerações de privacidade](https://github.com/Costanza22/Find-Them/blob/main/ARCHITECTURE.md)
+## Tecnologias
 
-## AgroTerry · Caso de projeto
+- **Linguagens:** JavaScript · TypeScript · Python
+- **Frontend:** React · Next.js · Tailwind CSS
+- **Backend e dados:** Node.js · FastAPI · PostgreSQL · SQLite · MySQL
+- **Ferramentas:** Git · Docker · Linux
+- **IA aplicada:** Visão computacional · Embeddings faciais · Busca por similaridade
 
-- **Pedido do cliente** · Apresentar as áreas produtivas e abrir um canal de contato para clientes e parceiros.
-- **Entrega** · Site responsivo com páginas de áreas produtivas, detalhes da operação e formulário de contato.
-- **Decisão técnica** · Organizei as rotas com o App Router do Next.js e reutilizei componentes de navegação e layout entre as páginas.
+## Formação e aprovações
 
-## Artigos e pesquisa
+- **UFPR — Universidade Federal do Paraná:** Especialização em Inteligência Artificial Aplicada, concluída.
+- **UFSC — Universidade Federal de Santa Catarina:** Ingresso após aprovação em processo seletivo.
+- **UTFPR — Universidade Tecnológica Federal do Paraná:** Aprovação em processo seletivo, sem ingresso.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://medium.com/%40costanza22/preservar-mem%C3%B3ria-tamb%C3%A9m-%C3%A9-um-problema-de-engenharia-patrim%C3%B4nio-hist%C3%B3rico-sob-o-olhar-de-uma-026a08d4d122"><img width="420" src="https://github.com/user-attachments/assets/0a999ef0-bee8-4daf-81a5-1aecd64cce30" alt="Imagem do projeto Joi Patrio"></a>
-      <h3><a href="https://medium.com/%40costanza22/preservar-mem%C3%B3ria-tamb%C3%A9m-%C3%A9-um-problema-de-engenharia-patrim%C3%B4nio-hist%C3%B3rico-sob-o-olhar-de-uma-026a08d4d122">Quando preservar patrimônio vira um problema de engenharia</a></h3>
-      <p>O contexto por trás do mapa de casarões de Joinville.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://medium.com/%40costanza22/como-a-intelig%C3%AAncia-artificial-est%C3%A1-ajudando-a-encontrar-pessoas-desaparecidas-9e5a7870e41f"><img width="420" src="./assets/projects/findthem.jpg" alt="Tela inicial do FindThem"></a>
-      <h3><a href="https://medium.com/%40costanza22/como-a-intelig%C3%AAncia-artificial-est%C3%A1-ajudando-a-encontrar-pessoas-desaparecidas-9e5a7870e41f">IA na busca por pessoas desaparecidas</a></h3>
-      <p>A motivação do FindThem e os cuidados com o uso de dados.</p>
-    </td>
-  </tr>
-</table>
+## Pesquisa e publicações
 
-- [DialySmart · Pesquisa em saúde na UFSC](https://github.com/Costanza22/dialysmart-ufsc) · Protótipo de pesquisa sobre predição de instabilidade em hemodiálise, com [dicionário de dados preliminar](https://github.com/Costanza22/dialysmart-ufsc/blob/main/docs/dicionario-dados.md).
+### [DialySmart — Informática em Saúde (UFSC)](https://github.com/Costanza22/dialysmart-ufsc)
 
-## Minha atividade no GitHub em 2026
+Protótipo de pesquisa que propõe o uso de inteligência artificial para apoiar a predição de instabilidade hemodinâmica durante sessões de hemodiálise. A base inicial foi desenvolvida com Next.js e TypeScript; o modelo preditivo e sua validação clínica fazem parte do escopo de pesquisa futuro.
 
-[Ver calendário oficial de contribuições de 2026 ↗](https://github.com/Costanza22?tab=overview&from=2026-01-01&to=2026-12-07)
+[Consultar o dicionário de dados preliminar](https://github.com/Costanza22/dialysmart-ufsc/blob/main/docs/dicionario-dados.md)
+
+**Artigos no Medium**
+
+- [IA na busca por pessoas desaparecidas](https://medium.com/%40costanza22/como-a-intelig%C3%AAncia-artificial-est%C3%A1-ajudando-a-encontrar-pessoas-desaparecidas-9e5a7870e41f) — motivação do FindThem, aplicações de visão computacional e responsabilidade no tratamento de dados.
+- [Preservar memória também é um problema de engenharia](https://medium.com/%40costanza22/preservar-mem%C3%B3ria-tamb%C3%A9m-%C3%A9-um-problema-de-engenharia-patrim%C3%B4nio-hist%C3%B3rico-sob-o-olhar-de-uma-026a08d4d122) — como a tecnologia pode contribuir para a documentação e valorização do patrimônio histórico.
+
+<details>
+  <summary><strong>Estatísticas do GitHub</strong></summary>
+
+  <p align="center"><img width="565" src="./assets/languages.svg" alt="JavaScript: 20, HTML: 16, TypeScript: 10, Python: 10, Outros ou sem classificação: 9, CSS: 6, Java: 3"></p>
+
+  Distribuição por linguagem principal em 74 repositórios públicos, sem forks. Cada repositório conta uma vez. Dados de 7 de dezembro de 2026.
+
+  [Ver contribuições no GitHub em 2026](https://github.com/Costanza22?tab=overview&from=2026-01-01&to=2026-12-31)
+</details>
