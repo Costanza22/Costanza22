@@ -17,7 +17,7 @@
 - **UFPR — Federal University of Paraná:** Postgraduate specialization in Applied Artificial Intelligence, completed.
 - **UFSC — Federal University of Santa Catarina:** Enrolled after successfully passing the admission process.
 - **UTFPR — Federal Technological University of Paraná:** Successfully passed the academic admission process.
-- **Católica de Santa Catarina:** Bachelor's degree in Software Engineering, completed in 2024.
+- **Undergraduate degree:** Bachelor's degree in Software Engineering, completed in 2024.
 
 **Admission process stages:** academic transcript review, professional résumé and experience assessment, logical reasoning and mathematics test, and interview.
 
