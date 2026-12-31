@@ -17,7 +17,7 @@
 - **UFPR — Universidade Federal do Paraná:** Especialização em Inteligência Artificial Aplicada, concluída.
 - **UFSC — Universidade Federal de Santa Catarina:** Ingresso após aprovação em processo seletivo.
 - **UTFPR — Universidade Tecnológica Federal do Paraná:** Aprovação em processo seletivo acadêmico.
-- **Católica de Santa Catarina:** Bacharelado em Engenharia de Software, concluído em 2024.
+- **Graduação:** Bacharelado em Engenharia de Software, concluído em 2024.
 
 **Etapas dos processos seletivos:** análise do histórico escolar, avaliação do currículo profissional e da experiência, prova de raciocínio lógico e matemática, e entrevista.
 
